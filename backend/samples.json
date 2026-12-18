@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1797570870907",
+    "sampleId": "IS-123",
+    "foodName": "milk",
+    "category": "Dairy",
+    "companyName": "KK company",
+    "testType": "Protein Test",
+    "status": "Pending",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "1797573531746",
+    "sampleId": "FS-108",
+    "foodName": "milk",
+    "category": "Dairy",
+    "companyName": "BHARATHA VILAS COMPANY",
+    "testType": "Protein Test",
+    "status": "Pending",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "1797574530680",
+    "sampleId": "fs-100",
+    "foodName": "ice cream",
+    "category": "Dairy",
+    "companyName": "vk",
+    "testType": "Fat Test",
+    "status": "Pending",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "1797574592374",
+    "sampleId": "Fs-001",
+    "foodName": "Ice cream ",
+    "category": "Dairy",
+    "companyName": "Vk",
+    "testType": "pH Test",
+    "status": "Pending",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "1797575989210",
+    "sampleId": "FS- 002",
+    "foodName": "Butter ",
+    "category": "Dairy",
+    "companyName": "KK company ",
+    "testType": "Fat Test",
+    "status": "In Progress",
+    "date": "2026-12-18"
+  }
+]
